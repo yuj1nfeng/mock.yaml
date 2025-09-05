@@ -1,0 +1,24 @@
+{
+    "name": "imock-yaml",
+    "version": "3.0.1",
+    "description": "mkck data from yaml",
+    "author": {
+        "name": "yujinfeng",
+        "email": "yujf1007@gmail.com"
+    },
+    "module": "index.js",
+    "type": "module",
+    "private": false,
+    "scripts": {
+        "test": "bun test",
+        "dev": "bun run example.js"
+    },
+    "publishConfig": {
+        "access": "public"
+    },
+    "dependencies": {
+        "@types/js-yaml": "^4.0.9",
+        "js-yaml": "^4.1.0",
+        "mockjs-extend": "^1.7.0"
+    }
+}
